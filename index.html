@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DIGIT PRINT - Commande Personnalisation</title>
+<style>
+:root{
+  --rouge:#E10600;
+  --noir:#111;
+  --gris:#f5f5f5;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Segoe UI',Arial,sans-serif;
+  background:linear-gradient(135deg, var(--gris) 0%, #e0e0e0 100%);
+  min-height:100vh;
+  padding:20px;
+  color:var(--noir);
+}
+
+.container{
+  max-width:650px;
+  margin:30px auto;
+  background:white;
+  padding:35px;
+  border-radius:15px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.12);
+  border-top:6px solid var(--rouge);
+}
+
+header{
+  text-align:center;
+  margin-bottom:25px;
+  padding-bottom:20px;
+  border-bottom:2px solid var(--gris);
+}
+
+.logo-img{
+  max-width:200px;
+  height:auto;
+  margin-bottom:8px;
+  filter:drop-shadow(0 3px 6px rgba(0,0,0,0.1));
+}
+
+.slogan{
+  color:#666;
+  font-size:15px;
+  margin-top:5px;
+  font-weight:500;
+}
+
+.about{
+  background:var(--gris);
+  padding:20px;
+  border-radius:12px;
+  margin-bottom:30px;
+  border-left:4px solid var(--rouge);
+}
+
+.about h3{
+  color:var(--rouge);
+  margin-bottom:10px;
+  font-size:18px;
+}
+
+.about p{
+  line-height:1.6;
+  color:#333;
+  font-size:14px;
+}
+
+h2{
+  color:var(--noir);
+  text-align:center;
+  margin:25px 0 20px;
+  font-size:24px;
+  font-weight:700;
+}
+
+label{
+  display:block;
+  margin-top:20px;
+  font-weight:600;
+  color:var(--noir);
+  font-size:15px;
+  margin-bottom:6px;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:13px;
+  border:2px solid #ddd;
+  border-radius:10px;
+  font-size:15px;
+  font-family:inherit;
+  transition:all 0.3s;
+  background:white;
+}
+
+input:focus,select:focus,textarea:focus{
+  border-color:var(--rouge);
+  outline:none;
+  box-shadow:0 0 0 4px rgba(225,6,0,0.15);
+}
+
+#prix{
+  font-size:28px;
+  color:white;
+  font-weight:800;
+  text-align:center;
+  margin:30px 0;
+  padding:18px;
+  background:linear-gradient(135deg, var(--rouge) 0%, #b80000 100%);
+  border-radius:12px;
+  box-shadow:0 4px 15px rgba(225,6,0,0.3);
+}
+
+.btn-group{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-top:30px;
+}
+
+button{
+  background:linear-gradient(135deg, var(--rouge) 0%, #c00500 100%);
+  color:white;
+  padding:16px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  font-weight:700;
+  transition:all 0.3s;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+button:hover{
+  background:var(--noir);
+  transform:translateY(-3px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.3);
+}
+
+.btn-reset{
+  background:linear-gradient(135deg, #666 0%, #444 100%);
+}
+
+.gallery{
+  margin:30px 0;
+  padding:25px;
+  background:var(--gris);
+  border-radius:12px;
+}
+
+.gallery h3{
+  text-align:center;
+  color:var(--rouge);
+  margin-bottom:15px;
+  font-size:20px;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+.gallery-grid img{
+  width:100%;
+  border-radius:10px;
+  border:3px solid var(--rouge);
+  aspect-ratio:1/1;
+  object-fit:cover;
+  transition:transform 0.3s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.05);
+}
+
+footer{
+  text-align:center;
+  margin-top:30px;
+  color:#888;
+  font-size:13px;
+}
+
+@media(max-width:600px){
+.container{padding:25px;margin:15px auto}
+.logo-img{max-width:130px}
+.btn-group{grid-template-columns:1fr}
+h2{font-size:20px}
+#prix{font-size:22px}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <img src="digit.png" alt="DIGIT PRINT Logo" class="logo-img">
+    <div class="slogan">T-shirt • Mug • Stanley • Pochette Personnalisés</div>
+  </header>
+
+  <div class="about">
+    <h3>À propos de DIGIT PRINT</h3>
+    <p>Spécialiste de la <strong>personnalisation d’articles</strong> à Bamako. T-shirt, Mug, Stanley, Pochette et plus. Qualité HD garantie, livraison dans tout le Mali.</p>
+    <div class="livraison">
+      🚚 Livraison GRATUITE à Bamako • Paiement à la livraison
+    </div>
+  </div>
+
+  <div class="gallery">
+    <h3>Nos Réalisations Pochettes</h3>
+    <div class="gallery-grid">
+      <img src="Photo.jpg" alt="Pochette DIA 9 graffiti">
+      <img src="Photo1.jpg" alt="Pochette couple">
+      <img src="Photo3.jpg" alt="Pochette personnalisée">
+    </div>
+  </div>
+
+  <h2>Commande en ligne rapide</h2>
+
+  <!-- FORMULAIRE AVEC TON EMAIL -->
+  <form action="https://formsubmit.co/sangareseydou774@gmail.com" method="POST" enctype="multipart/form-data">
+
+    <!-- Champs cachés FormSubmit -->
+    <input type="hidden" name="_subject" value="NOUVELLE COMMANDE DIGIT PRINT">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="https://wa.me/22376561810?text=Bonjour%20DIGIT%20PRINT%2C%20ma%20commande%20a%20été%20envoyée%20avec%20succès">
+
+    <label>1. Choisis ton produit</label>
+    <select name="Produit" id="produit" required>
+      <option value="">-- Sélectionner --</option>
+      <option value="T-shirt" data-prix="2000">T-shirt - 2000F CFA</option>
+      <option value="Mug" data-prix="2000">Mug - 2000F CFA</option>
+      <option value="Stanley" data-prix="7000">Stanley - 7000F CFA</option>
+      <option value="Pochette" data-prix="5000">Pochette téléphone - 5000F CFA</option>
+    </select>
+
+    <label id="label_taille">Taille T-shirt</label>
+    <select name="Taille" id="taille">
+      <option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option>
+    </select>
+
+    <label id="label_modele">Modèle de téléphone</label>
+    <select name="Modele" id="modele">
+      <option>Samsung</option><option>Tecno</option><option>iPhone</option>
+      <option>Honor</option><option>Huawei</option><option>Pixel</option>
+      <option>Redmi</option><option>Autres</option>
+    </select>
+
+    <label>2. Texte à imprimer</label>
+    <input type="text" name="Texte" placeholder="Ex: Joyeux Anniversaire Moussa">
+
+    <label>3. Upload ton visuel/logo HD</label>
+    <input type="file" name="Visuel" accept="image/*" required>
+
+    <label>4. Quantité</label>
+    <input type="number" name="Quantite" id="quantite" value="1" min="1" required>
+
+    <div id="prix">Prix total : 0F CFA</div>
+
+    <label>5. Ton nom complet</label>
+    <input type="text" name="Nom" placeholder="Prénom et Nom" required>
+
+    <label>6. Ton WhatsApp</label>
+    <input type="tel" name="WhatsApp" placeholder="+223 76 xx" required>
+
+    <label>7. Adresse de livraison</label>
+    <textarea name="Adresse" rows="3" placeholder="Quartier, rue, point de repère" required></textarea>
+
+    <div class="btn-group">
+      <button type="reset" class="btn-reset">Effacer</button>
+      <button type="submit">Commander maintenant</button>
+    </div>
+  </form>
+
+  <footer>
+    © 2026 DIGIT PRINT - Bamako, Mali<br>
+    WhatsApp: +223 76 56 18 10
+  </footer>
+</div>
+
+<script>
+const produit = document.getElementById('produit');
+const quantite = document.getElementById('quantite');
+const prixDiv = document.getElementById('prix');
+const taille = document.getElementById('taille');
+const modele = document.getElementById('modele');
+const labelTaille = document.getElementById('label_taille');
+const labelModele = document.getElementById('label_modele');
+
+function calculPrix(){
+  let prixUnit = produit.selectedOptions[0]?.dataset.prix || 0;
+  let qte = parseInt(quantite.value) || 1;
+  let total = prixUnit * qte;
+  prixDiv.innerText = "Prix total : " + total.toFixed(0) + "F CFA";
+}
+
+function afficherChamps(){
+  let val = produit.value;
+  labelTaille.style.display = val=="T-shirt"? "block" : "none";
+  taille.style.display = val=="T-shirt"? "block" : "none";
+  labelModele.style.display = val=="Pochette"? "block" : "none";
+  modele.style.display = val=="Pochette"? "block" : "none";
+}
+
+produit.addEventListener('change', ()=>{calculPrix(); afficherChamps();});
+quantite.addEventListener('input', calculPrix);
+afficherChamps(); calculPrix();
+</script>
+</body>
+</html>
